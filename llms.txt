@@ -12,6 +12,7 @@ Medidas, composição, disponibilidade, frete e condições comerciais devem ser
 - [Categorias de produtos](https://multiportas.curitiba.br/produtos/): Portas de madeira, caixilhos, batentes e ferragens.
 - [Modelos de portas de madeira](https://multiportas.curitiba.br/produtos/portas-de-madeira/): Dados para comparar os modelos fotografados no catálogo.
 - [Portas de entrada e pivotantes](https://multiportas.curitiba.br/produtos/portas-de-entrada/): Como comparar a abertura, o vão livre, a exposição ao tempo e os itens do orçamento.
+- [Portas de correr em Curitiba](https://multiportas.curitiba.br/produtos/portas-de-correr/): Diferenças entre trilho aparente e sistema embutido, medidas e ferragens para cotação.
 - [Caixilhos, batentes e vistas](https://multiportas.curitiba.br/produtos/caixilhos-e-batentes/): Estrutura da abertura, medidas e componentes.
 - [Fechaduras e ferragens](https://multiportas.curitiba.br/produtos/ferragens/): Compatibilidade e informações para consulta.
 - [Dobradiças de sobrepor](https://multiportas.curitiba.br/produtos/dobradicas-de-sobrepor/): Instalação, rebaixo, compatibilidade e informações para orçamento.
@@ -31,7 +32,7 @@ Medidas, composição, disponibilidade, frete e condições comerciais devem ser
 - [Sobre a Multi Portas](https://multiportas.curitiba.br/sobre/): Loja e processo de atendimento.
 - [Galeria de fotos reais](https://multiportas.curitiba.br/galeria/): Fotos do catálogo, do expositor, de portas em ambientes e de ferragens para portas de correr.
 - [Guia de escolha e medidas](https://multiportas.curitiba.br/guias/como-escolher-e-medir-portas/): Aplicação, aberturas, folha, vão, ferragens e cuidados.
-- [Política de privacidade e cookies](https://multiportas.curitiba.br/politica-de-privacidade.html): Formulário, serviços externos e medição opcional de anúncios.
+- [Política de privacidade e cookies](https://multiportas.curitiba.br/politica-de-privacidade.html): Formulário, serviços externos e medição opcional de visitas e anúncios.
 
 ## Optional
 

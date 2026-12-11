@@ -15,6 +15,16 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
-      - name: Notify participating search engines
-        run: node scripts/submit-indexnow.mjs
+      - name: Notify participating search engines about changed pages
+        if: github.event_name == 'push'
+        env:
+          PREVIOUS_REVISION: ${{ github.event.before }}
+          PUBLISHED_REVISION: ${{ github.sha }}
+        run: node scripts/submit-indexnow.mjs --changed "$PREVIOUS_REVISION" "$PUBLISHED_REVISION"
+
+      - name: Notify participating search engines about the current sitemap
+        if: github.event_name == 'workflow_dispatch'
+        run: node scripts/submit-indexnow.mjs --sitemap

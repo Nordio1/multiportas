@@ -47,7 +47,10 @@ async function verifyPages(pages) {
       const html = await response.text();
       const canonical = html.match(/<link\s+rel="canonical"\s+href="([^"]+)"/i)?.[1];
       const noindex = /<meta\s+name="(?:robots|bingbot)"\s+content="[^"]*\bnoindex\b/i.test(html);
-      return canonical === url && !noindex && (expected === undefined || html === expected);
+      // Cloudflare can remove its own email obfuscation control comments at the edge.
+      const matchesRelease = expected === undefined || html === expected ||
+        html === expected.replace(/<!--\/?email_off-->/g, "");
+      return canonical === url && !noindex && matchesRelease;
     }));
     if (results.some((result) => !result)) return false;
   }
